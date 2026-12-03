@@ -384,6 +384,29 @@ export const services = [
 
 export const projects = [
   {
+id: "hireme",
+title: "HireMe - Job Hiring & Talent Discovery Platform",
+shortDescription:
+"A full-stack recruitment platform that connects job seekers, employers, and administrators through an integrated job discovery, application, and recruitment management system.",
+image: "/projects/HireMe.png",
+techStack: ["Next.js", "React.js", "Express.js", "MongoDB", "Better Auth", "Stripe", "Tailwind CSS"],
+description:
+"HireMe is a comprehensive recruitment platform designed to streamline the hiring process by connecting job seekers with employers. Job seekers can explore and filter job listings, save opportunities, submit applications, upload resumes, and track their application statuses. Employers can create and manage job postings, review applications, prioritize candidates, and update recruitment statuses. The platform also features an administrative dashboard for managing users, companies, job postings, subscriptions, and platform activities. It includes secure authentication with email/password and Google sign-in, role-based access control, and Stripe-powered Pro/Premium subscription plans.",
+githubLink: "https://github.com/raiyan-noob/HireMe",
+challenges: [
+"Designing a multi-role recruitment system with distinct dashboards, permissions, and workflows for job seekers, employers, and administrators.",
+"Implementing secure role-based authorization to ensure users can only access and manage resources permitted by their roles.",
+"Building a comprehensive application management workflow that handles candidate submissions, employer reviews, and application status tracking.",
+"Integrating Stripe subscriptions while managing premium features and subscription-related access.",
+],
+improvements: [
+"Integrate AI-powered resume analysis and job recommendations to improve candidate-job matching.",
+"Introduce real-time notifications and messaging to streamline communication between employers and applicants.",
+"Add advanced recruitment analytics and reporting tools to help employers evaluate hiring performance.",
+"Implement interview scheduling and calendar integration to simplify the recruitment process.",
+],
+},
+  {
   id: "altru",
   title: "Altru - A Community-Driven Social Development Platform",
   shortDescription:
@@ -404,27 +427,6 @@ export const projects = [
     "Implement volunteer contribution tracking, participation history, and achievement badges to encourage continued community engagement.",
   ],
 },
-  {
-    id: "mindease",
-    title: "MindEase - A Flutter-based mental wellness app",
-    shortDescription:
-      "A Flutter-based mental wellness app designed to help users manage stress and emotions through personalized calming activities, breathing exercises, and curated content.",
-    image: "/projects/Mindease.jpg",
-    techStack: ["Flutter", "Dart", "Firebase"],
-    description:
-      "MindEase is a mobile application that lets users select how they are feeling and explore suitable calming content. Users can choose a mood such as sad, anxious, stressed, or calm, then select a preferred healing method such as entertainment, spiritual/religious content, poetry, or stories. The app also includes authentication, cloud-backed data storage, a breathing exercise, and a clean light/dark themed interface.",
-    githubLink: "https://github.com/raiyan-noob/MindEase",
-    challenges: [
-  "Designing an intuitive and calming user interface to support users experiencing different emotional states.",
-  "Organizing mood-based healing content across entertainment, spirituality, poetry, and stories.",
-  "Implementing interactive breathing exercises and smooth navigation between emotional wellness features.",
-],
-improvements: [
-  "Add anonymous community posts and comments to encourage emotional support and shared experiences.",
-  "Expand the library of mood-based healing resources, including guided breathing exercises and mindfulness activities.",
-  "Implement user profiles and personalized wellness progress tracking to support consistent emotional self-care.",
-],
-  },
   {
     id: "HarborCFO",
     title: "HarborCFO - SME Finance Copilot",
@@ -447,6 +449,50 @@ improvements: [
   "Expand reporting capabilities with customizable financial dashboards, automated reconciliation, and downloadable audit reports.",
 ],
   },
+  {
+    id: "mindease",
+    title: "MindEase - A Flutter-based mental wellness app",
+    shortDescription:
+      "A Flutter-based mental wellness app designed to help users manage stress and emotions through personalized calming activities, breathing exercises, and curated content.",
+    image: "/projects/Mindease.jpg",
+    techStack: ["Flutter", "Dart", "Firebase"],
+    description:
+      "MindEase is a mobile application that lets users select how they are feeling and explore suitable calming content. Users can choose a mood such as sad, anxious, stressed, or calm, then select a preferred healing method such as entertainment, spiritual/religious content, poetry, or stories. The app also includes authentication, cloud-backed data storage, a breathing exercise, and a clean light/dark themed interface.",
+    githubLink: "https://github.com/raiyan-noob/MindEase",
+    challenges: [
+  "Designing an intuitive and calming user interface to support users experiencing different emotional states.",
+  "Organizing mood-based healing content across entertainment, spirituality, poetry, and stories.",
+  "Implementing interactive breathing exercises and smooth navigation between emotional wellness features.",
+],
+improvements: [
+  "Add anonymous community posts and comments to encourage emotional support and shared experiences.",
+  "Expand the library of mood-based healing resources, including guided breathing exercises and mindfulness activities.",
+  "Implement user profiles and personalized wellness progress tracking to support consistent emotional self-care.",
+],
+  },
+  {
+id: "pizzahub",
+title: "PizzaHub - An Online Pizza Ordering Platform",
+shortDescription:
+"A full-stack food ordering platform that enables customers to explore pizza menus, place orders, and manage their purchases through a streamlined online ordering experience.",
+image: "/projects/PizzaHub.png",
+techStack: ["Next.js", "React.js", "Express.js", "Node.js", "MongoDB", "Better Auth", "JWT", "Stripe", "Tailwind CSS"],
+description:
+"PizzaHub is a full-stack online pizza ordering platform designed to simplify the food ordering experience. It provides customers with an intuitive interface to explore available pizzas, discover menu options, and place orders. The platform combines a responsive Next.js frontend with an Express.js backend and MongoDB database to handle application data and server-side operations. It also incorporates authentication and authorization mechanisms using Better Auth and JWT, alongside Stripe integration for payment processing.",
+githubLink: "https://github.com/raiyan-noob/pizzahub-client",
+challenges: [
+"Designing a smooth and responsive food ordering experience that makes menu browsing and order placement intuitive.",
+"Integrating the frontend with backend REST APIs to ensure reliable communication and consistent data handling.",
+"Implementing authentication and JWT-based authorization to secure user access and protected operations.",
+"Integrating Stripe payment processing while maintaining a reliable checkout workflow.",
+],
+improvements: [
+"Introduce real-time order tracking with live updates on preparation and delivery statuses.",
+"Implement an admin dashboard for managing menu items, pricing, orders, and customer information.",
+"Add customer reviews, ratings, and personalized recommendations to improve the ordering experience.",
+"Introduce promotional campaigns, discount coupons, and loyalty rewards to encourage customer retention.",
+],
+},
   {
     id: "castle-design",
     title: "Castle Design - A React-based portfolio website",
