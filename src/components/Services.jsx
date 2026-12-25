@@ -70,7 +70,7 @@ export default function Services() {
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.5, delay: 0.1 * index }}
                 whileHover={{ y: -8 }}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-base-200/50 p-7 shadow-xl backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:shadow-2xl hover:shadow-indigo-500/10"
+                className="hover-card group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-base-200/50 p-7 shadow-xl backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:shadow-2xl hover:shadow-indigo-500/10"
               >
                 <div>
                   <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500/15 via-purple-500/15 to-pink-500/15 border border-white/10 text-2xl text-indigo-400 shadow-inner transition-transform duration-300 group-hover:scale-110 group-hover:text-indigo-300">
@@ -120,7 +120,7 @@ export default function Services() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-16 overflow-hidden rounded-3xl border border-indigo-500/30 bg-gradient-to-r from-indigo-900/30 via-purple-900/30 to-pink-900/30 p-8 text-center backdrop-blur-xl shadow-2xl"
+          className="hover-card mt-16 overflow-hidden rounded-3xl border border-indigo-500/30 bg-gradient-to-r from-indigo-900/30 via-purple-900/30 to-pink-900/30 p-8 text-center backdrop-blur-xl shadow-2xl"
         >
           <h3 className="text-2xl font-extrabold text-base-content sm:text-3xl">
             Have a custom software project or need intelligent AI/web engineering?

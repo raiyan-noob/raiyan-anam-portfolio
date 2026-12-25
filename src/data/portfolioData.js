@@ -160,6 +160,12 @@ export const skills = {
       highlight: "Aggregation Pipelines, Mongoose, Indexing",
     },
     {
+  name: "PostgreSQL",
+  proficiency: "Intermediate",
+  icon: "SiPostgresql",
+  highlight: "SQL Queries, Joins, Indexing",
+},
+    {
       name: "Firebase",
       proficiency: "Proficient",
       icon: "SiFirebase",
@@ -384,6 +390,31 @@ export const services = [
 
 export const projects = [
   {
+  id: "meterline",
+  title: "MeterLine - LLM Cost Optimizer",
+  shortDescription:
+    "An LLM cost optimizer that analyzes AI workloads, compares model pricing, and recommends strategies to reduce API expenses without compromising efficiency.",
+  image: "/projects/Meterline.png",
+  techStack: ["Next.js", "React.js", "TypeScript", "Node.js", "Express.js", "Supabase", "Tailwind CSS"],
+  description:
+    "MeterLine is an LLM cost optimizer designed to help developers and businesses understand, analyze, and reduce their AI API expenses. Users can import OpenAI and Anthropic usage data through CSV files or describe their workloads in plain English with customizable usage inputs. The platform provides detailed cost breakdowns, compares different LLM providers and models against the currently used model, and identifies potential savings opportunities. It also recommends optimization strategies such as intelligent model routing, prompt caching, and batch processing. Additionally, users can generate estimated savings reports and share their cost analysis through shareable links.",
+  githubLink: "https://github.com/raiyan-noob/Meterline",
+  challenges: [
+    "Designing a flexible workload analysis system that supports both CSV imports and natural-language workload descriptions.",
+    "Building an accurate cost estimation engine that accounts for model pricing, token usage, and different provider pricing structures.",
+    "Implementing model-to-model comparisons to identify more cost-effective alternatives while considering workload requirements.",
+    "Developing an optimization recommendation system covering model selection, intelligent routing, prompt caching, and batch processing.",
+    "Presenting complex cost breakdowns and estimated savings in an intuitive and actionable interface.",
+  ],
+  improvements: [
+    "Integrate directly with OpenAI, Anthropic, and other LLM providers to retrieve real-time usage and billing data.",
+    "Introduce automated model routing based on cost, latency, and response quality.",
+    "Add historical usage tracking and analytics to monitor spending trends and optimization performance.",
+    "Implement configurable budget limits and alerts to help users prevent unexpected API expenses.",
+    "Expand optimization recommendations with benchmarking and response-quality evaluations.",
+  ],
+},
+  {
 id: "hireme",
 title: "HireMe - Job Hiring & Talent Discovery Platform",
 shortDescription:
@@ -405,6 +436,32 @@ improvements: [
 "Add advanced recruitment analytics and reporting tools to help employers evaluate hiring performance.",
 "Implement interview scheduling and calendar integration to simplify the recruitment process.",
 ],
+},
+{
+  id: "caresync",
+  title: "CareSync - AI-Powered Telehealth & Specialist Booking Platform",
+  shortDescription:
+    "An AI-powered healthcare platform that connects patients with verified medical specialists through intelligent symptom analysis, doctor discovery, appointment booking, and digital healthcare management.",
+  image: "/projects/CareSync.png",
+  techStack: ["Next.js", "React.js", "JavaScript", "Stripe", "Node.js", "Express.js", "MongoDB", "Better Auth", "JWT", "Google Gemini API", "Tailwind CSS"],
+  description:
+    "CareSync is an AI-powered telehealth platform designed to simplify healthcare access by connecting patients with verified medical specialists. Patients can search and filter doctors by specialization, explore available appointment slots, book consultations, and make payments through Stripe. The platform integrates Google Gemini AI to analyze patient symptoms, recommend relevant medical departments, and suggest suitable specialists. It features separate dashboards for patients, doctors, and administrators, supporting appointment management, prescription handling, doctor verification, and revenue analytics. The system also implements secure authentication, role-based access control, and a centralized healthcare management workflow.",
+  githubLink: "https://github.com/raiyan-noob/CareSync-Client",
+  challenges: [
+    "Designing a multi-role healthcare platform with separate dashboards and workflows for patients, doctors, and administrators.",
+    "Integrating Google Gemini API to analyze user-provided symptoms and generate relevant department and specialist recommendations.",
+    "Implementing an appointment booking system with doctor availability and scheduling management.",
+    "Integrating Stripe payment processing into the appointment booking workflow.",
+    "Building secure authentication and role-based authorization to protect sensitive healthcare operations.",
+    "Developing MongoDB aggregation pipelines to generate meaningful administrative analytics and revenue reports.",
+  ],
+  improvements: [
+    "Introduce real-time video consultations to enable remote doctor-patient appointments.",
+    "Implement real-time notifications and reminders for upcoming appointments and prescription updates.",
+    "Enhance AI-powered symptom analysis with more contextual medical guidance and improved specialist matching.",
+    "Add electronic medical records to maintain patients' medical history and consultation records.",
+    "Introduce follow-up appointment recommendations and automated healthcare reminders.",
+  ],
 },
   {
   id: "altru",
@@ -433,7 +490,7 @@ improvements: [
     shortDescription:
       "HarborCFO is an autonomous, deterministic, and fiduciary-grade SME finance copilot.",
     image: "/projects/harbor.png",
-    techStack: ["Next.js", "React", "MongoDB", "BetterAuth"],
+    techStack: ["Next.js", "React", "TypeScript", "Python", "MongoDB", "Better Auth", "Tailwind CSS"],
     description:
       "HarborCFO is an autonomous, deterministic, and fiduciary-grade SME finance copilot. It combines 91-day deterministic cash flow forecasting, multi-factor financing remedy matching, role-based access control (RBAC), and an AI copilot with real-time tool execution telemetry.",
     liveLink: "https://harborcfo.vercel.app/",

@@ -23,8 +23,24 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-base-300">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <footer className="relative overflow-hidden bg-base-300 border-t border-sky-200/15">
+      {/* Subtle winter snow-drift crest & frost shimmer */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-sky-200/10 via-sky-200/4 to-transparent"
+      />
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 1440 36"
+        preserveAspectRatio="none"
+        className="pointer-events-none absolute inset-x-0 top-0 h-5 w-full text-sky-100/12"
+      >
+        <path
+          fill="currentColor"
+          d="M0,18 C180,32 360,4 540,16 C720,28 900,6 1080,18 C1260,30 1350,12 1440,16 L1440,0 L0,0 Z"
+        />
+      </svg>
+      <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         {/* ── Three-column layout ─────────────────────────── */}
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {/* ── Left: Brand ───────────────────────────────── */}

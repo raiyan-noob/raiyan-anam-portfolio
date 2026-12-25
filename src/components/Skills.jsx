@@ -91,7 +91,7 @@ const ModernSkillCard = ({ skill }) => {
   const IconComponent = iconMap[skill.icon] || FaCode;
 
   return (
-    <div className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-base-200/40 p-5 shadow-lg backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:bg-base-200/70 hover:shadow-xl hover:shadow-indigo-500/10">
+    <div className="hover-card hover-lift group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-base-200/40 p-5 shadow-lg backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:bg-base-200/70 hover:shadow-xl hover:shadow-indigo-500/10">
       <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-indigo-500/50 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
       <div>
@@ -282,7 +282,7 @@ export default function Skills() {
 
         {/* ── Bottom Ecosystem Highlights ── */}
         <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-3">
-          <div className="glass-card rounded-2xl p-6 border border-amber-500/20 bg-amber-500/5">
+          <div className="glass-card hover-lift rounded-2xl p-6 border border-amber-500/20 bg-amber-500/5">
             <div className="flex items-center gap-3 mb-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/20 text-amber-400">
                 <FaTrophy className="text-lg" />
@@ -294,7 +294,7 @@ export default function Skills() {
             </p>
           </div>
 
-          <div className="glass-card rounded-2xl p-6 border border-cyan-500/20 bg-cyan-500/5">
+          <div className="glass-card hover-lift rounded-2xl p-6 border border-cyan-500/20 bg-cyan-500/5">
             <div className="flex items-center gap-3 mb-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/20 text-cyan-400">
                 <FaReact className="text-lg" />
@@ -306,7 +306,7 @@ export default function Skills() {
             </p>
           </div>
 
-          <div className="glass-card rounded-2xl p-6 border border-purple-500/20 bg-purple-500/5">
+          <div className="glass-card hover-lift rounded-2xl p-6 border border-purple-500/20 bg-purple-500/5">
             <div className="flex items-center gap-3 mb-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-purple-500/20 text-purple-400">
                 <FaTerminal className="text-lg" />

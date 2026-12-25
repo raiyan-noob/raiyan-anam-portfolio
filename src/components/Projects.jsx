@@ -118,7 +118,7 @@ export default function Projects() {
               {visibleProjects.map((project) => (
                 <div
                   key={project.id}
-                  className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-base-200/50 backdrop-blur-md shadow-xl transition-all duration-300 hover:border-indigo-500/50 hover:shadow-2xl hover:shadow-indigo-500/10"
+                  className="hover-card hover-lift group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-base-200/50 backdrop-blur-md shadow-xl transition-all duration-300 hover:border-indigo-500/50 hover:shadow-2xl hover:shadow-indigo-500/10"
                 >
                   {/* Card Image Banner */}
                   <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-base-300">

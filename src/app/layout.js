@@ -1,4 +1,6 @@
 import "./globals.css";
+import SnowfallBackground from "@/components/SnowfallBackground";
+import HoverEffect from "@/components/HoverEffect";
 
 export const metadata = {
   title: "Raiyan Anam | Full Stack Developer & Competitive Programmer",
@@ -40,7 +42,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="min-h-screen bg-base-100 text-base-content antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
-        {children}
+        <SnowfallBackground />
+        <HoverEffect />
+        <div className="relative z-[1]">{children}</div>
       </body>
     </html>
   );

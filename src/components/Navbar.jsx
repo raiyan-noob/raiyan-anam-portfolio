@@ -133,12 +133,17 @@ export default function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-3 sm:pt-4">
         <nav
-          className={`mx-auto flex items-center justify-between rounded-2xl px-4 sm:px-6 py-2.5 sm:py-3 transition-all duration-300 ${
+          className={`winter-frost-nav relative mx-auto flex items-center justify-between rounded-2xl px-4 sm:px-6 py-2.5 sm:py-3 transition-all duration-300 ${
             scrolled
-              ? "bg-base-100/85 shadow-2xl shadow-indigo-950/15 backdrop-blur-xl border border-white/10 dark:border-white/10"
-              : "bg-base-100/60 backdrop-blur-md border border-white/5"
+              ? "bg-base-100/85 shadow-2xl shadow-indigo-950/15 backdrop-blur-xl border border-sky-200/15 dark:border-sky-200/15"
+              : "bg-base-100/60 backdrop-blur-md border border-sky-200/10"
           }`}
         >
+          {/* Subtle winter frost shimmer along top edge */}
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-8 top-0 h-[1.5px] rounded-full bg-gradient-to-r from-transparent via-sky-200/55 to-transparent"
+          />
           {/* ── Brand Logo ── */}
           <a
             href="#home"

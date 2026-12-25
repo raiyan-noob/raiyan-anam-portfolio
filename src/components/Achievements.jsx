@@ -122,7 +122,7 @@ export default function Achievements() {
                 return (
                   <div
                     key={`${item.title}-${index}`}
-                    className="group relative flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 overflow-hidden rounded-2xl border border-white/10 bg-base-200/50 p-6 sm:p-7 shadow-lg backdrop-blur-md transition-all duration-300 hover:border-amber-500/40 hover:bg-base-200/80 hover:shadow-xl hover:shadow-amber-500/10"
+                    className="hover-card hover-lift group relative flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 overflow-hidden rounded-2xl border border-white/10 bg-base-200/50 p-6 sm:p-7 shadow-lg backdrop-blur-md transition-all duration-300 hover:border-amber-500/40 hover:bg-base-200/80 hover:shadow-xl hover:shadow-amber-500/10"
                   >
                     {/* Left Accent Bar */}
                     <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-amber-500 via-purple-500 to-indigo-500 opacity-60 transition-opacity duration-300 group-hover:opacity-100" />

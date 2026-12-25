@@ -115,7 +115,7 @@ const Education = () => {
                     isLeft ? "md:pr-12" : "md:pl-12"
                   }`}
                 >
-                  <div className="glass-card group relative rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10">
+                  <div className="glass-card hover-lift group relative rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10">
                     {/* Degree */}
                     <h3 className="gradient-text mb-1 text-lg font-bold sm:text-xl">
                       {item.degree}
